@@ -1,24 +1,29 @@
-# SkillPath – AI Classroom Network
+💡 Solution – Spark-Ed
 
-A Firebase-powered student-teacher web app with post sharing, notices, and profile features built visually in Firebase Studio.
+Spark-Ed bridges this gap by merging the structured academic environment with social media-like interactivity.
 
-## Tech Stack
+✨ Key Features
 
-- Firebase Studio
-- Next.js
-- Firebase Authentication
-- Firestore
-- Firebase Storage
-- Gemini API (for AI features)
-- Tailwind CSS
-- Shadcn/ui
+🔐 Firebase Authentication – Secure login/signup for students, teachers, and admins.
 
-## Features
+📰 Dashboard Feed – View and interact with class posts and updates.
 
-- **User Authentication**: Secure login/signup for students, teachers, and admins.
-- **Dashboard Feed**: A central feed to view all posts and notices.
-- **Notice Board**: A dedicated section for official announcements from teachers and admins.
-- **Content Upload**: Users can share posts with images and captions.
-- **User Profiles**: View and manage user profiles, including profile pictures and posts.
-- **Admin Panel**: A dashboard for administrators to manage users and content.
-- **AI Notice Summary**: An AI-powered tool for admins to quickly summarize long notices.
+📢 Notice Board – Teachers and admins can post announcements.
+
+📸 Upload Feature – Share projects, photos, and achievements.
+
+👤 Profile Page – Personalized user profiles with posts and images.
+
+⚙️ Admin Panel – Manage users, verify teachers, and remove inappropriate posts.
+
+🤖 AI Integration (Future) – Career suggestions, chatbot for queries, and AI notice summaries.
+
+🧠 Tech Stack
+
+Frontend: HTML, CSS, JavaScript (Responsive Design)
+
+Backend & Database: Firebase Authentication, Firestore, Firebase Storage
+
+Hosting: Firebase Hosting
+
+Future AI Integration: Gemini API / OpenAI API
