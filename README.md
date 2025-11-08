@@ -27,3 +27,13 @@ Backend & Database: Firebase Authentication, Firestore, Firebase Storage
 Hosting: Firebase Hosting
 
 Future AI Integration: Gemini API / OpenAI API
+
+🎯 Impact
+
+Increases student motivation and engagement
+
+Promotes peer interaction and teamwork
+
+Makes classrooms fun, social, and productive
+
+Encourages digital learning culture with AI integration
